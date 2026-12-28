@@ -13,6 +13,8 @@ python ramadan.py 2027
   Eid al-Adha       16 May 2027  (10 Dhul-Hijjah 1448)
   Islamic new year  06 Jun 2027  (1 Muharram 1449)
   Mawlid            14 Aug 2027  (12 Rabi al-Awwal 1449)
+  calculated calendar: Egypt announces each month by sighting,
+  so the announced first day can be one day either side.
 ```
 
 ```bash
