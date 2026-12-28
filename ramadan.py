@@ -144,6 +144,8 @@ def describe_key_dates(year, dates):
     for when, label, day, month, hijri_year in dates:
         lines.append("  %-17s %s  (%d %s %d)" % (label, when.strftime("%d %b %Y"),
                                                  day, MONTHS[month - 1][0], hijri_year))
+    lines.append("  calculated calendar: Egypt announces each month by sighting,")
+    lines.append("  so the announced first day can be one day either side.")
     return "\n".join(lines)
 
 
